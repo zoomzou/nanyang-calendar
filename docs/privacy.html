@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Nanyang Calendar 南洋日历</title>
+  <style>
+    :root { --bg: #FAF7F2; --surface: #FFFFFF; --text: #1F1D1A; --muted: #6A655E; --accent: #B84A39; --border: #E7E1D8; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-top: 20px; }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    h2 { font-size: 18px; color: var(--accent); margin-top: 22px; }
+    .muted { color: var(--muted); font-size: 14px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p><a href="./index.html">&larr; Nanyang Calendar</a></p>
+    <h1>Privacy Policy / 隐私政策</h1>
+    <p class="muted">Effective Date: December 1, 2026 &middot; Developer: Yang Chen &middot; Contact: <a href="mailto:helvetiaprep@proton.me">helvetiaprep@proton.me</a></p>
+
+    <div class="card">
+      <h2>1. Zero Data Collection (Data Not Collected)</h2>
+      <p><strong>Nanyang Calendar</strong> is designed as an offline-first utility. We do <strong>not</strong> collect, track, sell, or transmit your personal data, analytics, crash telemetry, advertising identifiers, or location data to any developer server or third-party SDK.</p>
+      <p>《南洋日历》采用 100% 离线优先架构，不含任何广告或第三方统计追踪 SDK，不向开发者服务器收集、存储或上传您的个人身份信息、位置或使用轨迹。</p>
+
+      <h2>2. On-Device Data &amp; Optional Apple System Permissions</h2>
+      <ul>
+        <li><strong>App Group Local Storage:</strong> Your preferences, theme choice, and family lunar anniversaries are stored locally on your device inside an Apple App Group container solely so Home &amp; Lock Screen widgets can render offline.</li>
+        <li><strong>Apple Calendar (EventKit — Optional):</strong> Only when you explicitly tap sync, the app writes public holidays, lunar 1st/15th, or your chosen anniversaries to a dedicated calendar on your device. Calendar data is never uploaded to us.</li>
+        <li><strong>Local Notifications (Optional):</strong> Reminder scheduling runs entirely on-device via Apple UserNotifications.</li>
+        <li><strong>iCloud Private Sync (Optional):</strong> If enabled, your family lunar anniversaries sync across your own Apple devices using your private Apple CloudKit container. The developer has zero access to your private iCloud database.</li>
+      </ul>
+
+      <h2>3. Holiday Configuration Updates</h2>
+      <p>No more than once every 30 days (or when you manually tap Check), the app may fetch static public holiday JSON files from GitHub Pages using standard HTTP/ETag caching so tentative holiday dates can stay accurate without shipping an app update. No personal identifiers are sent.</p>
+
+      <h2>4. In-App Purchases</h2>
+      <p>Optional Pro lifetime unlock purchases are processed exclusively by Apple via StoreKit 2. We never receive your payment card or billing details.</p>
+
+      <h2>5. Contact</h2>
+      <p>For privacy questions or support, email <a href="mailto:helvetiaprep@proton.me">helvetiaprep@proton.me</a>.</p>
+    </div>
+  </div>
+</body>
+</html>

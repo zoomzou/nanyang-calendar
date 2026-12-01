@@ -1,0 +1,45 @@
+{
+  "regionCode": "AU",
+  "version": "2028.1",
+  "lastUpdated": "2026-11-30T00:00:00+08:00",
+  "displayName": {
+    "en": "Australia",
+    "zhHans": "澳大利亚",
+    "zhHant": "澳洲",
+    "ms": "Australia"
+  },
+  "weekendPattern": "saturdaySunday",
+  "observedSundayRule": "explicitInData",
+  "lunarStyle": "enPinyin",
+  "folkPreset": "overseasChinese",
+  "subregions": [],
+  "holidays": [
+    {"id":"au-2026-nyd","date":"2026-01-01","name":{"en":"New Year's Day","zhHans":"元旦","zhHant":"元旦","ms":"Tahun Baru"},"shortCode":"NYD","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2026-ausday","date":"2026-01-26","name":{"en":"Australia Day","zhHans":"澳大利亚国庆日","zhHant":"澳洲國慶日","ms":"Hari Australia"},"shortCode":"AUS","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2026-gf","date":"2026-04-03","name":{"en":"Good Friday","zhHans":"耶稣受难日","zhHant":"耶穌受難節","ms":"Jumaat Agung"},"shortCode":"GF","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2026-em","date":"2026-04-06","name":{"en":"Easter Monday","zhHans":"复活节星期一","zhHant":"復活節星期一","ms":"Isnin Paskah"},"shortCode":"Easter","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2026-anzac","date":"2026-04-25","name":{"en":"Anzac Day","zhHans":"澳新军团日","zhHant":"澳紐軍團日","ms":"Hari Anzac"},"shortCode":"Anzac","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2026-king","date":"2026-06-08","name":{"en":"King's Birthday","zhHans":"国王诞辰","zhHant":"國王壽辰","ms":"Hari Keputeraan Raja"},"shortCode":"King","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2026-xmas","date":"2026-12-25","name":{"en":"Christmas Day","zhHans":"圣诞节","zhHant":"聖誕節","ms":"Hari Krismas"},"shortCode":"Xmas","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2026-box","date":"2026-12-28","name":{"en":"Boxing Day (Additional)","zhHans":"节礼日补假","zhHant":"節禮日補假","ms":"Boxing Day"},"shortCode":"Box","isStatutory":true,"isInLieu":true,"subjectToConfirmation":false},
+
+    {"id":"au-2027-nyd","date":"2027-01-01","name":{"en":"New Year's Day","zhHans":"元旦","zhHant":"元旦","ms":"Tahun Baru"},"shortCode":"NYD","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2027-ausday","date":"2027-01-26","name":{"en":"Australia Day","zhHans":"澳大利亚国庆日","zhHant":"澳洲國慶日","ms":"Hari Australia"},"shortCode":"AUS","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2027-gf","date":"2027-03-26","name":{"en":"Good Friday","zhHans":"耶稣受难日","zhHant":"耶穌受難節","ms":"Jumaat Agung"},"shortCode":"GF","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2027-em","date":"2027-03-29","name":{"en":"Easter Monday","zhHans":"复活节星期一","zhHant":"復活節星期一","ms":"Isnin Paskah"},"shortCode":"Easter","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2027-anzac","date":"2027-04-26","name":{"en":"Anzac Day (Observed)","zhHans":"澳新军团日补假","zhHant":"澳紐軍團日補假","ms":"Hari Anzac (Ganti)"},"shortCode":"Anzac","isStatutory":true,"isInLieu":true,"subjectToConfirmation":false},
+    {"id":"au-2027-king","date":"2027-06-14","name":{"en":"King's Birthday","zhHans":"国王诞辰","zhHant":"國王壽辰","ms":"Hari Keputeraan Raja"},"shortCode":"King","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2027-xmas","date":"2027-12-27","name":{"en":"Christmas Day (Observed)","zhHans":"圣诞节补假","zhHant":"聖誕節補假","ms":"Hari Krismas (Ganti)"},"shortCode":"Xmas","isStatutory":true,"isInLieu":true,"subjectToConfirmation":false},
+    {"id":"au-2027-box","date":"2027-12-28","name":{"en":"Boxing Day (Observed)","zhHans":"节礼日补假","zhHant":"節禮日補假","ms":"Boxing Day (Ganti)"},"shortCode":"Box","isStatutory":true,"isInLieu":true,"subjectToConfirmation":false},
+
+    {"id":"au-2028-nyd","date":"2028-01-03","name":{"en":"New Year's Day (Observed)","zhHans":"元旦补假","zhHant":"元旦補假","ms":"Tahun Baru (Ganti)"},"shortCode":"NYD","isStatutory":true,"isInLieu":true,"subjectToConfirmation":false},
+    {"id":"au-2028-ausday","date":"2028-01-26","name":{"en":"Australia Day","zhHans":"澳大利亚国庆日","zhHant":"澳洲國慶日","ms":"Hari Australia"},"shortCode":"AUS","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2028-gf","date":"2028-04-14","name":{"en":"Good Friday","zhHans":"耶稣受难日","zhHant":"耶穌受難節","ms":"Jumaat Agung"},"shortCode":"GF","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2028-em","date":"2028-04-17","name":{"en":"Easter Monday","zhHans":"复活节星期一","zhHant":"復活節星期一","ms":"Isnin Paskah"},"shortCode":"Easter","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2028-anzac","date":"2028-04-25","name":{"en":"Anzac Day","zhHans":"澳新军团日","zhHant":"澳紐軍團日","ms":"Hari Anzac"},"shortCode":"Anzac","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2028-king","date":"2028-06-12","name":{"en":"King's Birthday","zhHans":"国王诞辰","zhHant":"國王壽辰","ms":"Hari Keputeraan Raja"},"shortCode":"King","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2028-xmas","date":"2028-12-25","name":{"en":"Christmas Day","zhHans":"圣诞节","zhHant":"聖誕節","ms":"Hari Krismas"},"shortCode":"Xmas","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false},
+    {"id":"au-2028-box","date":"2028-12-26","name":{"en":"Boxing Day","zhHans":"节礼日","zhHant":"節禮日","ms":"Boxing Day"},"shortCode":"Box","isStatutory":true,"isInLieu":false,"subjectToConfirmation":false}
+  ],
+  "schoolHolidays": []
+}
